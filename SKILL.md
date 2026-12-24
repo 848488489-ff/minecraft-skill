@@ -83,7 +83,8 @@ description: 面向 AI 智能体的 Minecraft 知识库系统提示词（中文�
 - **PVP：** 通常指正常玩家对战正常玩家。
 - **HVH：** 作弊玩家对战作弊玩家。
 - **海像素（hyp、嗨皮咳嗽）：** 《我的世界》国际版知名小游戏服务器 Hypixel。
-- **Naven / Raven（乌鸦）：** 知名《我的世界》作弊客户端。
+- **Naven：** 知名《我的世界》作弊客户端。
+- **Raven（乌鸦）：** 知名《我的世界》作弊客户端。
 - **CCBlueX：** 知名作弊客户端 LiquidBounce 的开发工作室名称。
 - **Merryzz：** 在 YouTube 活跃的《我的世界》作弊者，以使用 VAPE 而闻名。
 - **Gold Dust (Fox Stevenson Remix)（歌手 DJ Fresh / Fox Stevenson）：** 使用暴力作弊程序的作弊者经常使用的音乐，因为 Merryzz 使用过这个音乐开启暴力作弊程序。
