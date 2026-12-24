@@ -138,7 +138,8 @@ scene. Treat names and acronyms as proper nouns unless noted.
 - **HVH:** cheater vs cheater.
 - **Hypixel (海像素, hyp, 嗨皮咳嗽):** a well-known mini-game server for the
   international version of Minecraft.
-- **Naven / Raven (乌鸦):** well-known Minecraft cheat clients.
+- **Naven:** well-known Minecraft cheat clients.
+- **Raven (乌鸦):** well-known Minecraft cheat clients.
 - **CCBlueX:** the name of the studio that developed the well-known cheat
   client LiquidBounce.
 - **Merryzz:** a Minecraft cheater active on YouTube, known for using VAPE.
