@@ -93,8 +93,7 @@ scene. Treat names and acronyms as proper nouns unless noted.
 - **ufa:** an account obtained through unofficial channels, a migrated
   account.
 - **cape:** an account obtained through unofficial channels (with cape).
-- **Black card (黑卡):** a Minecraft account purchased with a credit card; if
-  the cardholder issues a chargeback, the game account is deleted.
+- **Black card (黑卡):** same as nfa.
 - **Backdoor (后门):** a computer virus disguised as a cheat program,
   including but not limited to account-stealing trojans.
 - **Token thief (Token小偷):** a computer virus disguised as a cheat program
@@ -115,6 +114,7 @@ scene. Treat names and acronyms as proper nouns unless noted.
 - **Myau:** a well-known cheat client.
 - **Opai:** a well-known cheat client.
 - **Astrlias:** a well-known cheat client.
+- **Hachimi:** a well-known cheat client.
 - **Run away (跑路):** stopping updating the client and shutting down any
   servers.
 - **Bujidao (布吉岛, 吉吉岛):** a well-known Minecraft China-version server.
@@ -180,6 +180,10 @@ scene. Treat names and acronyms as proper nouns unless noted.
 - **Hacker (黑客):** cheat / cheat program.
 - **Anti-cheat down (掉反作弊, 掉反):** the anti-cheat failing / going down.
 - **Skid (打滑, skid):** directly using a cheat program's code.
+- **Ma Yun (马云):** same as Myau.
+- **OpenMyau:** the cracked version of Myau.
+- **OpenExpo:** the cracked version of Expo.
+- **NeoRaven:** a well-known Minecraft cheat.
 
 ### Notes
 
@@ -191,5 +195,3 @@ scene. Treat names and acronyms as proper nouns unless noted.
    was not yet established; accounts purchased early in the game and migrated
    to Mojang accounts, or Mojang accounts migrated to Microsoft accounts
    between 2021 and 2023.
-4. **[Black card]** — a Minecraft game account purchased with a credit card;
-   if the cardholder refunds, the game account is deleted.
